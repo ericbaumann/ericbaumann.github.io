@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#0a0a0f] text-[#fafafa] font-mono;
+  }
+
+  ::selection {
+    @apply bg-[#22c55e] text-[#0a0a0f];
+  }
+}

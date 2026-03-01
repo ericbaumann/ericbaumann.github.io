@@ -1,0 +1,71 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const experience = [
+  {
+    title: "Senior Software Engineer, Shared Services",
+    company: "dbt Labs",
+    location: "Remote, US",
+    period: "2023 — now",
+    description: "Maturing the dbt Platform by operating shared gRPC services, improving observability, and empowering engineers across the company."
+  },
+  {
+    title: "Software Engineer, Shipments",
+    company: "dbt Labs",
+    location: "Remote, US",
+    period: "2022 — 2023",
+    description: "Helped users effectively operationalize & scale their dbt Cloud deployments. Expanded and improved integrations (data warehouses, git providers, customer support)."
+  },
+  {
+    title: "Senior Consultant",
+    company: "Headstorm LLC",
+    location: "Pittsburgh, PA",
+    period: "2020 — 2022",
+    description: "Practiced human-centered engineering practices in construction of modern web & mobile applications."
+  },
+  {
+    title: "Technology Analyst",
+    company: "Deloitte Consulting LLC",
+    location: "Pittsburgh, PA",
+    period: "2019 — 2020",
+    description: "Created automated financial modeling pipeline for global hybrid, multi-cloud WAN deployment. Organized learning & development events within Cloud Engineering."
+  }
+];
+---
+
+<Layout>
+  <section id="hero" class="mb-10">
+    <h1 class="mb-4 font-semibold text-xl">Eric Baumann</h1>
+    <div class="[&_p]:mb-6 leading-7">
+      <p>
+        <span class="text-green-500">Software Engineer</span>
+        <span class="opacity-50">| dbt Labs</span>
+      </p>
+      <p class="opacity-50">
+        I don't just write code; I navigate ambiguity to build products with purpose.
+      </p>
+      <p class="opacity-50">
+        Detail-oriented by nature, lifelong learner by choice, and currently solving problems from my remote HQ in Pittsburgh.
+      </p>
+    </div>
+  </section>
+
+  <section id="experience" class="scroll-mt-50">
+    <h2 class="opacity-50 uppercase mb-6 mt-15">Experience</h2>
+    <ul>
+      {experience.map((job) => (
+        <li class="mb-4 grid grid-cols-1 md:grid-cols-10">
+          <span class="opacity-50 text-[0.87rem] col-span-2">{job.period}</span>
+          <div class="col-span-8">
+            <div>
+              <span>{job.title}</span>
+              <span class="opacity-50">|</span>
+              <span>{job.company}</span>
+            </div>
+            <p class="text-[0.87rem] opacity-50">{job.description}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Layout>
