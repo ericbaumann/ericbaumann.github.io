@@ -3,18 +3,11 @@ import Layout from '../layouts/Layout.astro';
 
 const experience = [
   {
-    title: "Senior Software Engineer, Shared Services",
+    title: "Senior Software Engineer",
     company: "dbt Labs",
     location: "Remote, US",
-    period: "2023 — now",
-    description: "Maturing the dbt Platform by operating shared gRPC services, improving observability, and empowering engineers across the company."
-  },
-  {
-    title: "Software Engineer, Shipments",
-    company: "dbt Labs",
-    location: "Remote, US",
-    period: "2022 — 2023",
-    description: "Helped users effectively operationalize & scale their dbt Cloud deployments. Expanded and improved integrations (data warehouses, git providers, customer support)."
+    period: "2022 — now",
+    description: "Helped users effectively operationalize & scale their dbt Cloud deployments. Owned & operated shared gRPC infrastructure for the dbt Platform. Two-time hackathon award recipient."
   },
   {
     title: "Senior Consultant",
@@ -33,36 +26,36 @@ const experience = [
 ];
 ---
 
-<Layout>
+<Layout title="Eric Baumann">
   <section id="hero" class="mb-10">
     <h1 class="mb-4 font-semibold text-xl">Eric Baumann</h1>
     <div class="[&_p]:mb-6 leading-7">
       <p>
-        <span class="text-green-500">Software Engineer</span>
-        <span class="opacity-50">| dbt Labs</span>
+        <span class="text-green">Software Engineer</span>
+        <span class="opacity-70">| dbt Labs</span>
       </p>
-      <p class="opacity-50">
-        I don't just write code; I navigate ambiguity to build products with purpose.
+      <p class="opacity-70">
+        Building products with purpose.
       </p>
-      <p class="opacity-50">
+      <p class="opacity-70">
         Detail-oriented by nature, lifelong learner by choice, and currently solving problems from my remote HQ in Pittsburgh.
       </p>
     </div>
   </section>
 
   <section id="experience" class="scroll-mt-50">
-    <h2 class="opacity-50 uppercase mb-6 mt-15">Experience</h2>
+    <h2 class="opacity-70 uppercase mb-6 mt-15">Experience</h2>
     <ul>
       {experience.map((job) => (
         <li class="mb-4 grid grid-cols-1 md:grid-cols-10">
-          <span class="opacity-50 text-[0.87rem] col-span-2">{job.period}</span>
+          <span class="opacity-70 text-[0.87rem] col-span-2">{job.period}</span>
           <div class="col-span-8">
             <div>
               <span>{job.title}</span>
-              <span class="opacity-50">|</span>
+              <span class="opacity-70">|</span>
               <span>{job.company}</span>
             </div>
-            <p class="text-[0.87rem] opacity-50">{job.description}</p>
+            <p class="text-[0.87rem] opacity-70">{job.description}</p>
           </div>
         </li>
       ))}
